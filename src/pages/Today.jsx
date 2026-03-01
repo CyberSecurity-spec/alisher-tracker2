@@ -1,4 +1,5 @@
 import React from 'react'
+import { Dumbbell, BookOpen, Zap } from 'lucide-react'
 
 const WEEK_PLAN = [
   {
@@ -117,7 +118,10 @@ export default function Today() {
     <section className="section" aria-label="План по дням недели">
       <div className="section__head">
         <div>
-          <h2 className="section__title">План по дням недели</h2>
+          <h2 className="section__title">
+            <Zap size={20} />
+            План по дням недели
+          </h2>
           <div className="section__sub">Сегодняшний день — сверху</div>
         </div>
         <div className="pill">Пн–Вс</div>
@@ -135,20 +139,29 @@ export default function Today() {
               >
                 <div className="daycard__head">
                   <div>
-                    <div className="daycard__title">{d.day}</div>
+                    <div className="daycard__title">
+                      <Zap size={18} />
+                      {d.day}
+                    </div>
                     <div className="daycard__sub">Упражнения + учёба</div>
                   </div>
                 </div>
 
                 <div className="daycard__grid">
-                  <div className="daycard__label">Упражнения</div>
+                  <div className="daycard__label">
+                    <Dumbbell size={14} style={{marginRight: '6px', display: 'inline'}} />
+                    Упражнения
+                  </div>
                   <div className="daycard__static">
                     {d.exercises.map((x, i) => (
                       <div key={i}>• {x}</div>
                     ))}
                   </div>
 
-                  <div className="daycard__label">Учёба</div>
+                  <div className="daycard__label">
+                    <BookOpen size={14} style={{marginRight: '6px', display: 'inline'}} />
+                    Учёба
+                  </div>
                   <div className="daycard__static">
                     {d.study.map((x, i) => (
                       <div key={i}>• {x}</div>

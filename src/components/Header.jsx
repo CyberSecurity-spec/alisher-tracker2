@@ -1,5 +1,6 @@
 import React from 'react'
 import { NavLink } from 'react-router-dom'
+import { User, CalendarDays, BarChart3 } from 'lucide-react'
 
 export default function Header() {
   return (
@@ -14,9 +15,18 @@ export default function Header() {
         </a>
 
         <nav className="nav" aria-label="Навигация">
-          <NavLink className={({isActive}) => 'nav__link' + (isActive ? ' is-active' : '')} to="/about">Обо мне</NavLink>
-          <NavLink className={({isActive}) => 'nav__link' + (isActive ? ' is-active' : '')} to="/today">Сегодня</NavLink>
-          <NavLink className={({isActive}) => 'nav__link' + (isActive ? ' is-active' : '')} to="/stats">Статистика</NavLink>
+          <NavLink className={({isActive}) => 'nav__link' + (isActive ? ' is-active' : '')} to="/about">
+            <User size={16} style={{marginRight: '6px'}} />
+            Обо мне
+          </NavLink>
+          <NavLink className={({isActive}) => 'nav__link' + (isActive ? ' is-active' : '')} to="/today">
+            <CalendarDays size={16} style={{marginRight: '6px'}} />
+            Сегодня
+          </NavLink>
+          <NavLink className={({isActive}) => 'nav__link' + (isActive ? ' is-active' : '')} to="/stats">
+            <BarChart3 size={16} style={{marginRight: '6px'}} />
+            Статистика
+          </NavLink>
         </nav>
       </div>
     </header>

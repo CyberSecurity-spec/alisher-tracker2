@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react'
+import { User, Languages, Zap } from 'lucide-react'
 
 export default function About() {
 
@@ -21,7 +22,10 @@ export default function About() {
     <section className="section" aria-label="Профиль">
       <div className="section__head">
         <div>
-          <h2 className="section__title">Мой профиль</h2>
+          <h2 className="section__title">
+            <User size={20} />
+            Мой профиль
+          </h2>
           <div className="section__sub">Рост, языки, навыки</div>
         </div>
         <div className="pill">About</div>
@@ -31,7 +35,10 @@ export default function About() {
         <div className="about-grid">
 
           <div className="about-card">
-            <div className="about-card__title">Физические данные</div>
+            <div className="about-card__title">
+              <User size={18} />
+              Физические данные
+            </div>
             <ul className="about-list">
               <li><span>Рост</span><strong>— 175 см</strong></li>
               <li><span>Вес</span><strong>— 57 кг</strong></li>
@@ -39,7 +46,10 @@ export default function About() {
           </div>
 
           <div className="about-card">
-            <div className="about-card__title">Языки</div>
+            <div className="about-card__title">
+              <Languages size={18} />
+              Языки
+            </div>
 
             <div className="lang" data-level="90">
               <div className="lang__head">
@@ -70,7 +80,10 @@ export default function About() {
           </div>
 
           <div className="about-card">
-            <div className="about-card__title">Навыки</div>
+            <div className="about-card__title">
+              <Zap size={18} />
+              Навыки
+            </div>
             <ul className="about-tags">
               <li>Тренировки и дисциплина</li>
               <li>Web-разработка</li>

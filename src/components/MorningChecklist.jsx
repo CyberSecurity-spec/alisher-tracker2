@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react'
+import { Sunrise, CheckCircle2 } from 'lucide-react'
 
 const DEFAULT_ITEMS = [
   { id: 'water_wash', text: 'Утро: вода + умыться' },
@@ -44,7 +45,10 @@ export default function MorningChecklist() {
     <section className="section" aria-label="Что делать утром">
       <div className="section__head">
         <div>
-          <h2 className="section__title">Что делать утром</h2>
+          <h2 className="section__title">
+            <Sunrise size={20} />
+            Что делать утром
+          </h2>
           <div className="section__sub">Постоянный список. Просто отмечай ✅</div>
         </div>
         <div className="pill">{dateLabel}</div>

@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react'
+import { Flame, RotateCcw } from 'lucide-react'
 
 function getWeekStartISO(d = new Date()) {
   const x = new Date(d)
@@ -74,7 +75,10 @@ export default function WeekTracker() {
     <section className="section" aria-label="Неделя">
       <div className="section__head">
         <div>
-          <h2 className="section__title">Неделя</h2>
+          <h2 className="section__title">
+            <Flame size={20} />
+            Неделя
+          </h2>
           <div className="section__sub">Отмечай дни, чтобы держать ритм</div>
         </div>
         <div className="pill">Трекер</div>
@@ -84,10 +88,16 @@ export default function WeekTracker() {
         <div className="week" aria-label="Трекер недели">
           <div className="week__head">
             <div>
-              <div className="week__title">Неделя</div>
+              <div className="week__title">
+                <Flame size={18} />
+                Неделя
+              </div>
               <div className="week__meta">{formatRange(weekStart)}</div>
             </div>
-            <button className="week__reset" type="button" onClick={reset}>Сброс</button>
+            <button className="week__reset" type="button" onClick={reset}>
+              <RotateCcw size={14} style={{marginRight: '6px'}} />
+              Сброс
+            </button>
           </div>
 
           <div className="week__row" role="group" aria-label="Дни недели">
